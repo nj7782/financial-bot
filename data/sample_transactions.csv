@@ -1,0 +1,38 @@
+date,merchant,amount,category,account,notes,is_recurring
+2026-11-01,Acme Corp Payroll,4200.00,Income,Checking,November salary,false
+2026-11-01,Landlord Rent,-1450.00,Rent,Checking,November rent,true
+2026-11-02,Netflix,-15.99,Subscriptions,Checking,Standard plan,true
+2026-11-03,Spotify,-10.99,Subscriptions,Checking,,true
+2026-11-04,Whole Foods,-86.42,Groceries,Checking,,false
+2026-11-05,Uber,-18.50,Transport,Checking,,false
+2026-11-06,Chipotle,-14.25,Dining,Checking,,false
+2026-11-07,Amazon,-64.19,Shopping,Checking,,false
+2026-11-08,Shell,-42.10,Transport,Checking,,false
+2026-11-09,Starbucks,-6.75,Dining,Checking,,false
+2026-11-10,PG&E Electric,-98.40,Utilities,Checking,,true
+2026-11-12,Trader Joe's,-54.22,Groceries,Checking,,false
+2026-11-14,AMC Cinema,-28.00,Entertainment,Checking,,false
+2026-11-16,DoorDash,-32.40,Dining,Checking,,false
+2026-11-18,Target,-71.55,Shopping,Checking,,false
+2026-11-20,Lyft,-22.10,Transport,Checking,,false
+2026-11-22,CVS Pharmacy,-18.90,Health,Checking,,false
+2026-11-24,Whole Foods,-79.15,Groceries,Checking,,false
+2026-11-26,Steam,-29.99,Entertainment,Checking,,false
+2026-11-28,Uber,-15.20,Transport,Checking,,false
+2026-11-30,iCloud,-2.99,Subscriptions,Checking,,true
+2026-12-01,Acme Corp Payroll,4200.00,Income,Checking,December salary,false
+2026-12-01,Landlord Rent,-1450.00,Rent,Checking,December rent,true
+2026-12-01,Netflix,-15.99,Subscriptions,Checking,Standard plan,true
+2026-12-01,Spotify,-10.99,Subscriptions,Checking,,true
+2026-12-01,iCloud,-2.99,Subscriptions,Checking,,true
+2026-12-01,Whole Foods,-92.18,Groceries,Checking,,false
+2026-12-01,Uber,-24.60,Transport,Checking,,false
+2026-12-01,Chipotle,-13.80,Dining,Checking,,false
+2026-12-01,Amazon,-48.22,Shopping,Checking,,false
+2026-12-02,Starbucks,-7.15,Dining,Checking,,false
+2026-12-02,Shell,-39.80,Transport,Checking,,false
+2026-12-02,Trader Joe's,-61.40,Groceries,Checking,,false
+2026-12-02,DoorDash,-27.90,Dining,Checking,,false
+2026-12-02,PG&E Electric,-101.20,Utilities,Checking,,true
+2026-12-02,Target,-55.10,Shopping,Checking,,false
+2026-12-02,Notion,-10.00,Subscriptions,Checking,,true

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "financial-bot"
+version = "1.0.0"
+description = "Chat-first AI money coach for spending, budgets, subscriptions, and cash-flow insights."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Jitin", email = "73245324+nj7782@users.noreply.github.com" }]
+dependencies = [
+  "rich>=13.9.0",
+  "typer>=0.15.0",
+  "pydantic>=2.10.0",
+  "fastapi>=0.115.0",
+  "uvicorn>=0.34.0",
+  "httpx>=0.28.0",
+  "python-dateutil>=2.9.0",
+  "plotly>=5.24.0",
+  "streamlit>=1.41.0",
+  "pandas>=2.2.0",
+]
+
+[project.scripts]
+financial-bot = "financial_bot.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["financial_bot*"]

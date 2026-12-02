@@ -1,0 +1,29 @@
+$ financial-bot chat
+
+you> how's my month
+2026-12 so far
+• Income   $4,200.00
+• Spending $1,961.32
+• Net      $2,238.68
+
+Highlights:
+• Healthy spend rate: You're using 47% of income so far.
+• Top spend categories: Rent $1,450.00, Groceries $153.58, Shopping $103.32
+• 6 subscriptions spotted: About $1,589.77 / month in recurring charges.
+
+you> subscriptions
+Found 6 subscriptions (~$1,589.77 / month):
+• Landlord Rent — ~$1,450.00/mo (Rent)
+• PG&E Electric — ~$99.80/mo (Utilities)
+• Netflix — ~$15.99/mo (Subscriptions)
+• Spotify — ~$10.99/mo (Subscriptions)
+• Notion — ~$10.00/mo (Subscriptions)
+• iCloud — ~$2.99/mo (Subscriptions)
+
+you> can I afford $40 dining
+Looks affordable. $40.00 fits in Dining ($201.15 left this month). Cash buffer $2,238.68.
+
+you> weekly recap
+Weekly recap:
+• 7-day spend: Spent $2,009.50 in the last 7 days (up $1,889.35 vs prior week).
+• Biggest category this week: Rent at $1,450.00.
