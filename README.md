@@ -20,7 +20,7 @@ No bank login required for the demo: it ships with a realistic sample ledger in 
 - **Typer + Rich** CLI chat
 - **FastAPI** JSON API
 - **Streamlit + Plotly** dashboard
-- Deterministic intent coach (works offline) + optional OpenAI chat completions
+- Offline AI planner (cuts, anomalies, savings projections) + optional OpenAI grounding
 
 ## Quick start
 
@@ -68,6 +68,21 @@ export OPENAI_API_KEY=sk-...
 financial-bot ask "what should I cut this month?"
 ```
 
+Offline AI still answers planning questions without a key:
+
+```bash
+financial-bot ask "how can I save \$100"
+financial-bot ask "any unusual spending?"
+financial-bot ask "help me plan an emergency fund"
+```
+
+## Tests
+
+```bash
+pip install -r requirements.txt -e .
+pytest -q
+```
+
 ## Screenshots
 
 ![Spend mix](docs/screenshots/spend_mix.png)
@@ -81,11 +96,13 @@ Demo clip of the coach answering live questions: [`docs/demo_session.txt`](docs/
 ```text
 financial_bot/
   cli.py          # seed / summary / chat / ask
-  coach.py        # intent router + optional LLM
+  coach.py        # intent router + AI planner + optional LLM
+  ai.py           # anomalies, cut plans, savings projections
   insights.py     # budgets, subscriptions, recap, afford
   db.py           # SQLite ledger
   api.py          # FastAPI
   app.py          # Streamlit UI
+tests/
 data/
   sample_transactions.csv
 docs/screenshots/
